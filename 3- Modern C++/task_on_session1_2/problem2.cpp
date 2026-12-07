@@ -1,8 +1,9 @@
 #include <iostream>
-using namespace std;
 #include <vector>
 #include <string>
 #include <math.h>
+
+using namespace std;
 
 bool isAlienSorted(vector<string> &words, string order)
 {

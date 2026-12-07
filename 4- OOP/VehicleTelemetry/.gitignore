@@ -1,0 +1,7 @@
+/build*/
+/logs/*
+!/logs/.gitkeep
+*.o
+*.a
+*.log
+compile_commands.json

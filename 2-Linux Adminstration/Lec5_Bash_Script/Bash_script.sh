@@ -57,3 +57,26 @@ echo ${fruits[@]}
 echo ${!fruits[@]}
 
 echo "First fruit: ${fruits[0]}"
+
+
+# Function to be executed when a signal is caught
+on_exit() {
+  echo "Caught signal, cleaning up..."
+  # Perform any cleanup tasks here
+  # For example, removing a temporary file
+  rm -f /tmp/simple_tempfile
+  echo "Cleanup done. Exiting."
+}
+# Set the trap to catch SIGINT (Ctrl+C) and SIGTERM (termination signal)
+trap on_exit SIGINT SIGTERM
+touch /tmp/simple_tempfile
+
+# Create a temporary file to simulate a resource that needs cleanup
+echo "Script is running. Press Ctrl+C to interrupt."
+
+# Simulate a long-running task
+while true; do
+echo "Working..."
+sleep 1
+done
+

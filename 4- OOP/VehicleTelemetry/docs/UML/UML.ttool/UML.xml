@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TURTLEGMODELING version="4.0" ANIMATE_INTERACTIVE_SIMULATION="true" ACTIVATE_PENALTIES="true" UPDATE_INFORMATION_DIPLO_SIM="true" ANIMATE_WITH_INFO_DIPLO_SIM="true" OPEN_DIAG_DIPLO_SIM="false" LAST_SELECTED_MAIN_TAB="0" LAST_SELECTED_SUB_TAB="0" TAGS="deactivated root" SHOW_TAGS="true" REMOVE_NETWORKING="true">
+<AISuggestions>
+
+</AISuggestions>
+
+<Modeling type="AVATAR Design" nameTab="Design" tabs="Block Diagram$SystemData$RawTelemetryData$ProcessedDataAttributes$DiagnosticDataAttributes$ControlDataAttributes$SystemConfig" >
+<AVATARBlockDiagramPanel name="Block Diagram" minX="10" maxX="2500" minY="10" maxY="1500" zoom="1.0" >
+<MainCode value="void __user_init() {"/>
+<MainCode value="}"/>
+<Optimized value="true" />
+<considerTimingOperators value="true" />
+<Validated value="" />
+<Ignored value="" />
+
+<CONNECTOR type="5001" id="452" index="0" uid="24a5bde8-3cab-4aac-aae4-66ede4941c37" >
+<cdparam x="881" y="246" />
+<sizeparam width="0" height="0" minWidth="0" minHeight="0" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<infoparam name="connector" value="{info}" />
+<TGConnectingPoint num="0" id="453" />
+<P1  x="854" y="230" id="411" />
+<P2  x="853" y="178" id="98" />
+<AutomaticDrawing  data="true" />
+<new d="false" />
+<tags value="" />
+</CONNECTOR>
+<COMPONENT type="5000" id="409" index="1" uid="b684062e-1410-4e4d-9b5d-fb09da0a688f" >
+<cdparam x="729" y="230" />
+<sizeparam width="250" height="200" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="Block" value="SystemConfig" />
+<new d="false" />
+<TGConnectingPoint num="0" id="410" />
+<TGConnectingPoint num="1" id="411" />
+<TGConnectingPoint num="2" id="412" />
+<TGConnectingPoint num="3" id="413" />
+<TGConnectingPoint num="4" id="414" />
+<TGConnectingPoint num="5" id="415" />
+<TGConnectingPoint num="6" id="416" />
+<TGConnectingPoint num="7" id="417" />
+<TGConnectingPoint num="8" id="418" />
+<TGConnectingPoint num="9" id="419" />
+<TGConnectingPoint num="10" id="420" />
+<TGConnectingPoint num="11" id="421" />
+<TGConnectingPoint num="12" id="422" />
+<TGConnectingPoint num="13" id="423" />
+<TGConnectingPoint num="14" id="424" />
+<TGConnectingPoint num="15" id="425" />
+<TGConnectingPoint num="16" id="426" />
+<TGConnectingPoint num="17" id="427" />
+<TGConnectingPoint num="18" id="428" />
+<TGConnectingPoint num="19" id="429" />
+<TGConnectingPoint num="20" id="430" />
+<TGConnectingPoint num="21" id="431" />
+<TGConnectingPoint num="22" id="432" />
+<TGConnectingPoint num="23" id="433" />
+<TGConnectingPoint num="24" id="434" />
+<TGConnectingPoint num="25" id="435" />
+<TGConnectingPoint num="26" id="436" />
+<TGConnectingPoint num="27" id="437" />
+<TGConnectingPoint num="28" id="438" />
+<TGConnectingPoint num="29" id="439" />
+<TGConnectingPoint num="30" id="440" />
+<TGConnectingPoint num="31" id="441" />
+<TGConnectingPoint num="32" id="442" />
+<TGConnectingPoint num="33" id="443" />
+<TGConnectingPoint num="34" id="444" />
+<TGConnectingPoint num="35" id="445" />
+<TGConnectingPoint num="36" id="446" />
+<TGConnectingPoint num="37" id="447" />
+<TGConnectingPoint num="38" id="448" />
+<TGConnectingPoint num="39" id="449" />
+<tags value="" />
+<extraparam>
+<blockType data="block" color="-4072719" />
+<CryptoBlock value="false" />
+<Attribute access="0" var="0" id="speedRange" value="" type="5" typeOther="MeasurementRange" />
+<Attribute access="0" var="0" id="speedThresholds" value="" type="5" typeOther="DiagnosticThresholds" />
+<Attribute access="0" var="0" id="radarRange" value="" type="5" typeOther="MeasurementRange" />
+<Attribute access="0" var="0" id="radarThresholds" value="" type="5" typeOther="DiagnosticThresholds" />
+<Attribute access="0" var="0" id="engineTempThresholds" value="" type="5" typeOther="MeasurementRange" />
+<Attribute access="0" var="0" id="batteryChargeRange" value="" type="5" typeOther="MeasurementRange" />
+<Attribute access="0" var="0" id="batteryChargeThresholds" value="" type="5" typeOther="DiagnosticThresholds" />
+<Attribute access="0" var="0" id="batteryTempThresholds" value="" type="5" typeOther="DiagnosticThresholds" />
+<Attribute access="0" var="0" id="batteryTempRange" value="" type="5" typeOther="MeasurementRange" />
+<Attribute access="0" var="0" id="fuelRange" value="" type="5" typeOther="MeasurementRange" />
+<Attribute access="0" var="0" id="fuelThresholds" value="" type="5" typeOther="DiagnosticThresholds" />
+<Attribute access="0" var="0" id="control" value="" type="5" typeOther="ControlConfig" />
+<Attribute access="0" var="0" id="cyclePeriod" value="1000" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5000" id="366" index="2" uid="850ecb1c-8361-46c3-80b5-24865a03f714" >
+<cdparam x="446" y="546" />
+<sizeparam width="249" height="82" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="Block" value="ControlDataAttributes" />
+<new d="false" />
+<TGConnectingPoint num="0" id="367" />
+<TGConnectingPoint num="1" id="368" />
+<TGConnectingPoint num="2" id="369" />
+<TGConnectingPoint num="3" id="370" />
+<TGConnectingPoint num="4" id="371" />
+<TGConnectingPoint num="5" id="372" />
+<TGConnectingPoint num="6" id="373" />
+<TGConnectingPoint num="7" id="374" />
+<TGConnectingPoint num="8" id="375" />
+<TGConnectingPoint num="9" id="376" />
+<TGConnectingPoint num="10" id="377" />
+<TGConnectingPoint num="11" id="378" />
+<TGConnectingPoint num="12" id="379" />
+<TGConnectingPoint num="13" id="380" />
+<TGConnectingPoint num="14" id="381" />
+<TGConnectingPoint num="15" id="382" />
+<TGConnectingPoint num="16" id="383" />
+<TGConnectingPoint num="17" id="384" />
+<TGConnectingPoint num="18" id="385" />
+<TGConnectingPoint num="19" id="386" />
+<TGConnectingPoint num="20" id="387" />
+<TGConnectingPoint num="21" id="388" />
+<TGConnectingPoint num="22" id="389" />
+<TGConnectingPoint num="23" id="390" />
+<TGConnectingPoint num="24" id="391" />
+<TGConnectingPoint num="25" id="392" />
+<TGConnectingPoint num="26" id="393" />
+<TGConnectingPoint num="27" id="394" />
+<TGConnectingPoint num="28" id="395" />
+<TGConnectingPoint num="29" id="396" />
+<TGConnectingPoint num="30" id="397" />
+<TGConnectingPoint num="31" id="398" />
+<TGConnectingPoint num="32" id="399" />
+<TGConnectingPoint num="33" id="400" />
+<TGConnectingPoint num="34" id="401" />
+<TGConnectingPoint num="35" id="402" />
+<TGConnectingPoint num="36" id="403" />
+<TGConnectingPoint num="37" id="404" />
+<TGConnectingPoint num="38" id="405" />
+<TGConnectingPoint num="39" id="406" />
+<tags value="" />
+<extraparam>
+<blockType data="block" color="-4072719" />
+<CryptoBlock value="false" />
+<Attribute access="0" var="0" id="controlCommand" value="" type="5" typeOther="ControlCommand" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5000" id="280" index="3" uid="ad9a9f8d-3cee-4234-a787-52fc00f83b1e" >
+<cdparam x="450" y="645" />
+<sizeparam width="255" height="154" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="Block" value="DiagnosticDataAttributes" />
+<new d="false" />
+<TGConnectingPoint num="0" id="281" />
+<TGConnectingPoint num="1" id="282" />
+<TGConnectingPoint num="2" id="283" />
+<TGConnectingPoint num="3" id="284" />
+<TGConnectingPoint num="4" id="285" />
+<TGConnectingPoint num="5" id="286" />
+<TGConnectingPoint num="6" id="287" />
+<TGConnectingPoint num="7" id="288" />
+<TGConnectingPoint num="8" id="289" />
+<TGConnectingPoint num="9" id="290" />
+<TGConnectingPoint num="10" id="291" />
+<TGConnectingPoint num="11" id="292" />
+<TGConnectingPoint num="12" id="293" />
+<TGConnectingPoint num="13" id="294" />
+<TGConnectingPoint num="14" id="295" />
+<TGConnectingPoint num="15" id="296" />
+<TGConnectingPoint num="16" id="297" />
+<TGConnectingPoint num="17" id="298" />
+<TGConnectingPoint num="18" id="299" />
+<TGConnectingPoint num="19" id="300" />
+<TGConnectingPoint num="20" id="301" />
+<TGConnectingPoint num="21" id="302" />
+<TGConnectingPoint num="22" id="303" />
+<TGConnectingPoint num="23" id="304" />
+<TGConnectingPoint num="24" id="305" />
+<TGConnectingPoint num="25" id="306" />
+<TGConnectingPoint num="26" id="307" />
+<TGConnectingPoint num="27" id="308" />
+<TGConnectingPoint num="28" id="309" />
+<TGConnectingPoint num="29" id="310" />
+<TGConnectingPoint num="30" id="311" />
+<TGConnectingPoint num="31" id="312" />
+<TGConnectingPoint num="32" id="313" />
+<TGConnectingPoint num="33" id="314" />
+<TGConnectingPoint num="34" id="315" />
+<TGConnectingPoint num="35" id="316" />
+<TGConnectingPoint num="36" id="317" />
+<TGConnectingPoint num="37" id="318" />
+<TGConnectingPoint num="38" id="319" />
+<TGConnectingPoint num="39" id="320" />
+<tags value="" />
+<extraparam>
+<blockType data="block" color="-4072719" />
+<CryptoBlock value="false" />
+<Attribute access="0" var="0" id="speedResult" value="" type="5" typeOther="DiagnosticResult" />
+<Attribute access="0" var="0" id="radarResult" value="" type="5" typeOther="DiagnosticResult" />
+<Attribute access="0" var="0" id="engineTempResult" value="" type="5" typeOther="DiagnosticResult" />
+<Attribute access="0" var="0" id="batteryChargeResult" value="" type="5" typeOther="DiagnosticResult" />
+<Attribute access="0" var="0" id="batteryTempResult" value="" type="5" typeOther="DiagnosticResult" />
+<Attribute access="0" var="0" id="fuelResult" value="" type="5" typeOther="DiagnosticResult" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5000" id="237" index="4" uid="c0662ee3-5e27-47e7-b0f4-9bb9acad5182" >
+<cdparam x="452" y="211" />
+<sizeparam width="232" height="155" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="Block" value="ProcessedDataAttributes" />
+<new d="false" />
+<TGConnectingPoint num="0" id="238" />
+<TGConnectingPoint num="1" id="239" />
+<TGConnectingPoint num="2" id="240" />
+<TGConnectingPoint num="3" id="241" />
+<TGConnectingPoint num="4" id="242" />
+<TGConnectingPoint num="5" id="243" />
+<TGConnectingPoint num="6" id="244" />
+<TGConnectingPoint num="7" id="245" />
+<TGConnectingPoint num="8" id="246" />
+<TGConnectingPoint num="9" id="247" />
+<TGConnectingPoint num="10" id="248" />
+<TGConnectingPoint num="11" id="249" />
+<TGConnectingPoint num="12" id="250" />
+<TGConnectingPoint num="13" id="251" />
+<TGConnectingPoint num="14" id="252" />
+<TGConnectingPoint num="15" id="253" />
+<TGConnectingPoint num="16" id="254" />
+<TGConnectingPoint num="17" id="255" />
+<TGConnectingPoint num="18" id="256" />
+<TGConnectingPoint num="19" id="257" />
+<TGConnectingPoint num="20" id="258" />
+<TGConnectingPoint num="21" id="259" />
+<TGConnectingPoint num="22" id="260" />
+<TGConnectingPoint num="23" id="261" />
+<TGConnectingPoint num="24" id="262" />
+<TGConnectingPoint num="25" id="263" />
+<TGConnectingPoint num="26" id="264" />
+<TGConnectingPoint num="27" id="265" />
+<TGConnectingPoint num="28" id="266" />
+<TGConnectingPoint num="29" id="267" />
+<TGConnectingPoint num="30" id="268" />
+<TGConnectingPoint num="31" id="269" />
+<TGConnectingPoint num="32" id="270" />
+<TGConnectingPoint num="33" id="271" />
+<TGConnectingPoint num="34" id="272" />
+<TGConnectingPoint num="35" id="273" />
+<TGConnectingPoint num="36" id="274" />
+<TGConnectingPoint num="37" id="275" />
+<TGConnectingPoint num="38" id="276" />
+<TGConnectingPoint num="39" id="277" />
+<tags value="" />
+<extraparam>
+<blockType data="block" color="-4072719" />
+<CryptoBlock value="false" />
+<Attribute access="0" var="0" id="processedSpeed" value="" type="5" typeOther="SensorReading" />
+<Attribute access="0" var="0" id="processedRadar" value="" type="5" typeOther="SensorReading" />
+<Attribute access="0" var="0" id="processedEngineTemp" value="" type="5" typeOther="SensorReading" />
+<Attribute access="0" var="0" id="processedBatteryCharge" value="" type="5" typeOther="SensorReading" />
+<Attribute access="0" var="0" id="processedBatteryTemp" value="" type="5" typeOther="SensorReading" />
+<Attribute access="0" var="0" id="processedFuelLevel" value="" type="5" typeOther="SensorReading" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5003" id="185" index="5" uid="8bf1b300-ec4c-4f20-ad7c-f2e5cb358f03" >
+<cdparam x="88" y="801" />
+<sizeparam width="214" height="95" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="ControlConfig" value="ControlConfig" />
+<new d="false" />
+<TGConnectingPoint num="0" id="186" />
+<TGConnectingPoint num="1" id="187" />
+<TGConnectingPoint num="2" id="188" />
+<TGConnectingPoint num="3" id="189" />
+<TGConnectingPoint num="4" id="190" />
+<TGConnectingPoint num="5" id="191" />
+<TGConnectingPoint num="6" id="192" />
+<TGConnectingPoint num="7" id="193" />
+<tags value="" />
+<extraparam>
+<Attribute access="0" var="0" id="speedLimit" value="100" type="8" typeOther="" />
+<Attribute access="0" var="0" id="recoveryCycles" value="2" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5003" id="176" index="6" uid="9738804a-c2e2-4fa3-ab9a-403ac6be4972" >
+<cdparam x="87" y="676" />
+<sizeparam width="209" height="112" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="DiagnosticThresholds" value="DiagnosticThresholds" />
+<new d="false" />
+<TGConnectingPoint num="0" id="177" />
+<TGConnectingPoint num="1" id="178" />
+<TGConnectingPoint num="2" id="179" />
+<TGConnectingPoint num="3" id="180" />
+<TGConnectingPoint num="4" id="181" />
+<TGConnectingPoint num="5" id="182" />
+<TGConnectingPoint num="6" id="183" />
+<TGConnectingPoint num="7" id="184" />
+<tags value="" />
+<extraparam>
+<Attribute access="0" var="0" id="warning" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="error" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="critical" value="0" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5003" id="167" index="7" uid="97b7aae0-e1d8-4890-b4d9-5805b09c8c50" >
+<cdparam x="97" y="575" />
+<sizeparam width="198" height="91" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="MeasurementRange" value="MeasurementRange" />
+<new d="false" />
+<TGConnectingPoint num="0" id="168" />
+<TGConnectingPoint num="1" id="169" />
+<TGConnectingPoint num="2" id="170" />
+<TGConnectingPoint num="3" id="171" />
+<TGConnectingPoint num="4" id="172" />
+<TGConnectingPoint num="5" id="173" />
+<TGConnectingPoint num="6" id="174" />
+<TGConnectingPoint num="7" id="175" />
+<tags value="" />
+<extraparam>
+<Attribute access="0" var="0" id="minimum" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="maximum" value="0" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5003" id="158" index="8" uid="e51d4f0e-13f8-40b2-a466-ba67514bc98d" >
+<cdparam x="89" y="432" />
+<sizeparam width="225" height="131" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="ControlCommand" value="ControlCommand" />
+<new d="false" />
+<TGConnectingPoint num="0" id="159" />
+<TGConnectingPoint num="1" id="160" />
+<TGConnectingPoint num="2" id="161" />
+<TGConnectingPoint num="3" id="162" />
+<TGConnectingPoint num="4" id="163" />
+<TGConnectingPoint num="5" id="164" />
+<TGConnectingPoint num="6" id="165" />
+<TGConnectingPoint num="7" id="166" />
+<tags value="" />
+<extraparam>
+<Attribute access="0" var="0" id="action" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="targetSpeed" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="hasTarget" value="false" type="4" typeOther="" />
+<Attribute access="0" var="0" id="hasReason" value="false" type="4" typeOther="" />
+<Attribute access="0" var="0" id="reason" value="0" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5003" id="149" index="9" uid="08c70ec1-24af-4832-829b-75ea53a04ce2" >
+<cdparam x="108" y="284" />
+<sizeparam width="195" height="135" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="DiagnosticResult" value="DiagnosticResult" />
+<new d="false" />
+<TGConnectingPoint num="0" id="150" />
+<TGConnectingPoint num="1" id="151" />
+<TGConnectingPoint num="2" id="152" />
+<TGConnectingPoint num="3" id="153" />
+<TGConnectingPoint num="4" id="154" />
+<TGConnectingPoint num="5" id="155" />
+<TGConnectingPoint num="6" id="156" />
+<TGConnectingPoint num="7" id="157" />
+<tags value="" />
+<extraparam>
+<Attribute access="0" var="0" id="sensorID" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="signalType" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="status" value="2" type="8" typeOther="" />
+<Attribute access="0" var="0" id="hasSeverity" value="false" type="4" typeOther="" />
+<Attribute access="0" var="0" id="severity" value="0" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5003" id="140" index="10" uid="f0ead17f-b843-445b-a23d-20815ea8e5c7" >
+<cdparam x="109" y="66" />
+<sizeparam width="200" height="94" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="RawReading" value="RawReading" />
+<new d="false" />
+<TGConnectingPoint num="0" id="141" />
+<TGConnectingPoint num="1" id="142" />
+<TGConnectingPoint num="2" id="143" />
+<TGConnectingPoint num="3" id="144" />
+<TGConnectingPoint num="4" id="145" />
+<TGConnectingPoint num="5" id="146" />
+<TGConnectingPoint num="6" id="147" />
+<TGConnectingPoint num="7" id="148" />
+<tags value="" />
+<extraparam>
+<Attribute access="0" var="0" id="value" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="available" value="false" type="4" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5000" id="82" index="11" uid="c9ab3b60-e18c-4d20-ab17-57234938711d" >
+<cdparam x="445" y="375" />
+<sizeparam width="257" height="157" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="Block" value="RawTelemetryData" />
+<new d="false" />
+<TGConnectingPoint num="0" id="42" />
+<TGConnectingPoint num="1" id="43" />
+<TGConnectingPoint num="2" id="44" />
+<TGConnectingPoint num="3" id="45" />
+<TGConnectingPoint num="4" id="46" />
+<TGConnectingPoint num="5" id="47" />
+<TGConnectingPoint num="6" id="48" />
+<TGConnectingPoint num="7" id="49" />
+<TGConnectingPoint num="8" id="50" />
+<TGConnectingPoint num="9" id="51" />
+<TGConnectingPoint num="10" id="52" />
+<TGConnectingPoint num="11" id="53" />
+<TGConnectingPoint num="12" id="54" />
+<TGConnectingPoint num="13" id="55" />
+<TGConnectingPoint num="14" id="56" />
+<TGConnectingPoint num="15" id="57" />
+<TGConnectingPoint num="16" id="58" />
+<TGConnectingPoint num="17" id="59" />
+<TGConnectingPoint num="18" id="60" />
+<TGConnectingPoint num="19" id="61" />
+<TGConnectingPoint num="20" id="62" />
+<TGConnectingPoint num="21" id="63" />
+<TGConnectingPoint num="22" id="64" />
+<TGConnectingPoint num="23" id="65" />
+<TGConnectingPoint num="24" id="66" />
+<TGConnectingPoint num="25" id="67" />
+<TGConnectingPoint num="26" id="68" />
+<TGConnectingPoint num="27" id="69" />
+<TGConnectingPoint num="28" id="70" />
+<TGConnectingPoint num="29" id="71" />
+<TGConnectingPoint num="30" id="72" />
+<TGConnectingPoint num="31" id="73" />
+<TGConnectingPoint num="32" id="74" />
+<TGConnectingPoint num="33" id="75" />
+<TGConnectingPoint num="34" id="76" />
+<TGConnectingPoint num="35" id="77" />
+<TGConnectingPoint num="36" id="78" />
+<TGConnectingPoint num="37" id="79" />
+<TGConnectingPoint num="38" id="80" />
+<TGConnectingPoint num="39" id="81" />
+<tags value="" />
+<extraparam>
+<blockType data="block" color="-4072719" />
+<CryptoBlock value="false" />
+<Attribute access="0" var="0" id="rawSpeed" value="" type="5" typeOther="RawReading" />
+<Attribute access="0" var="0" id="rawRadar" value="" type="5" typeOther="RawReading" />
+<Attribute access="0" var="0" id="rawEngineTemp" value="" type="5" typeOther="RawReading" />
+<Attribute access="0" var="0" id="rawBatteryCharge" value="" type="5" typeOther="RawReading" />
+<Attribute access="0" var="0" id="rawBatteryTemp" value="" type="5" typeOther="RawReading" />
+<Attribute access="0" var="0" id="rawFuelLevel" value="" type="5" typeOther="RawReading" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5003" id="91" index="12" uid="d3838725-6ab1-4303-807c-f1c497d69ad4" >
+<cdparam x="107" y="172" />
+<sizeparam width="202" height="101" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="SensorReading" value="SensorReading" />
+<new d="false" />
+<TGConnectingPoint num="0" id="83" />
+<TGConnectingPoint num="1" id="84" />
+<TGConnectingPoint num="2" id="85" />
+<TGConnectingPoint num="3" id="86" />
+<TGConnectingPoint num="4" id="87" />
+<TGConnectingPoint num="5" id="88" />
+<TGConnectingPoint num="6" id="89" />
+<TGConnectingPoint num="7" id="90" />
+<tags value="" />
+<extraparam>
+<Attribute access="0" var="0" id="value" value="0" type="8" typeOther="" />
+<Attribute access="0" var="0" id="status" value="2" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+<COMPONENT type="5000" id="132" index="13" uid="056b5a83-742f-48d8-96f3-61729ca01f63" >
+<cdparam x="750" y="40" />
+<sizeparam width="207" height="138" minWidth="5" minHeight="2" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="BlockX" value="SystemData" />
+<new d="false" />
+<TGConnectingPoint num="0" id="92" />
+<TGConnectingPoint num="1" id="93" />
+<TGConnectingPoint num="2" id="94" />
+<TGConnectingPoint num="3" id="95" />
+<TGConnectingPoint num="4" id="96" />
+<TGConnectingPoint num="5" id="97" />
+<TGConnectingPoint num="6" id="98" />
+<TGConnectingPoint num="7" id="99" />
+<TGConnectingPoint num="8" id="100" />
+<TGConnectingPoint num="9" id="101" />
+<TGConnectingPoint num="10" id="102" />
+<TGConnectingPoint num="11" id="103" />
+<TGConnectingPoint num="12" id="104" />
+<TGConnectingPoint num="13" id="105" />
+<TGConnectingPoint num="14" id="106" />
+<TGConnectingPoint num="15" id="107" />
+<TGConnectingPoint num="16" id="108" />
+<TGConnectingPoint num="17" id="109" />
+<TGConnectingPoint num="18" id="110" />
+<TGConnectingPoint num="19" id="111" />
+<TGConnectingPoint num="20" id="112" />
+<TGConnectingPoint num="21" id="113" />
+<TGConnectingPoint num="22" id="114" />
+<TGConnectingPoint num="23" id="115" />
+<TGConnectingPoint num="24" id="116" />
+<TGConnectingPoint num="25" id="117" />
+<TGConnectingPoint num="26" id="118" />
+<TGConnectingPoint num="27" id="119" />
+<TGConnectingPoint num="28" id="120" />
+<TGConnectingPoint num="29" id="121" />
+<TGConnectingPoint num="30" id="122" />
+<TGConnectingPoint num="31" id="123" />
+<TGConnectingPoint num="32" id="124" />
+<TGConnectingPoint num="33" id="125" />
+<TGConnectingPoint num="34" id="126" />
+<TGConnectingPoint num="35" id="127" />
+<TGConnectingPoint num="36" id="128" />
+<TGConnectingPoint num="37" id="129" />
+<TGConnectingPoint num="38" id="130" />
+<TGConnectingPoint num="39" id="131" />
+<tags value="" />
+<extraparam>
+<blockType data="block" color="-4072719" />
+<CryptoBlock value="false" />
+<Attribute access="0" var="1" id="config" value="0" type="8" typeOther="" />
+<Attribute access="0" var="1" id="rawData" value="0" type="8" typeOther="" />
+<Attribute access="0" var="1" id="processedData" value="0" type="8" typeOther="" />
+<Attribute access="0" var="1" id="diagnosticReport" value="0" type="8" typeOther="" />
+<Attribute access="0" var="1" id="controlCommand" value="0" type="8" typeOther="" />
+</extraparam>
+</COMPONENT>
+
+
+</AVATARBlockDiagramPanel>
+
+<AVATARStateMachineDiagramPanel name="SystemData" minX="10" maxX="2500" minY="10" maxY="1500" zoom="1.0" >
+<COMPONENT type="5100" id="134" index="0" uid="01242896-702b-4c3c-88a4-7bdd744dace3" >
+<cdparam x="400" y="50" />
+<sizeparam width="15" height="15" minWidth="1" minHeight="1" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="start state" value="null" />
+<new d="false" />
+<TGConnectingPoint num="0" id="133" />
+<tags value="" />
+</COMPONENT>
+
+
+</AVATARStateMachineDiagramPanel>
+
+<AVATARStateMachineDiagramPanel name="RawTelemetryData" minX="10" maxX="2500" minY="10" maxY="1500" zoom="1.0" >
+<COMPONENT type="5100" id="136" index="0" uid="52256ed9-10e5-44fe-be0d-608b72da02ad" >
+<cdparam x="400" y="50" />
+<sizeparam width="15" height="15" minWidth="1" minHeight="1" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="start state" value="null" />
+<new d="false" />
+<TGConnectingPoint num="0" id="135" />
+<tags value="" />
+</COMPONENT>
+
+
+</AVATARStateMachineDiagramPanel>
+
+<AVATARStateMachineDiagramPanel name="ProcessedDataAttributes" minX="10" maxX="2500" minY="10" maxY="1500" zoom="1.0" >
+<COMPONENT type="5100" id="278" index="0" uid="f2cba64c-0a62-4248-b71d-42ed786ece4b" >
+<cdparam x="400" y="50" />
+<sizeparam width="15" height="15" minWidth="0" minHeight="0" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="start state" value="null" />
+<new d="false" />
+<TGConnectingPoint num="0" id="279" />
+<tags value="" />
+</COMPONENT>
+
+
+</AVATARStateMachineDiagramPanel>
+
+<AVATARStateMachineDiagramPanel name="DiagnosticDataAttributes" minX="10" maxX="2500" minY="10" maxY="1500" zoom="1.0" >
+<COMPONENT type="5100" id="321" index="0" uid="e0f2ed28-ba65-4379-8de5-466ca2278bf9" >
+<cdparam x="400" y="50" />
+<sizeparam width="15" height="15" minWidth="0" minHeight="0" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="start state" value="null" />
+<new d="false" />
+<TGConnectingPoint num="0" id="322" />
+<tags value="" />
+</COMPONENT>
+
+
+</AVATARStateMachineDiagramPanel>
+
+<AVATARStateMachineDiagramPanel name="ControlDataAttributes" minX="10" maxX="2500" minY="10" maxY="1500" zoom="1.0" >
+<COMPONENT type="5100" id="407" index="0" uid="821fe8f8-bb96-4bcf-9338-da420fadba06" >
+<cdparam x="400" y="50" />
+<sizeparam width="15" height="15" minWidth="0" minHeight="0" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="start state" value="null" />
+<new d="false" />
+<TGConnectingPoint num="0" id="408" />
+<tags value="" />
+</COMPONENT>
+
+
+</AVATARStateMachineDiagramPanel>
+
+<AVATARStateMachineDiagramPanel name="SystemConfig" minX="10" maxX="2500" minY="10" maxY="1500" zoom="1.0" >
+<COMPONENT type="5100" id="450" index="0" uid="95bf030e-a3db-4796-881f-f349d2c9d7a6" >
+<cdparam x="400" y="50" />
+<sizeparam width="15" height="15" minWidth="0" minHeight="0" maxWidth="2000" maxHeight="2000" minDesiredWidth="0" minDesiredHeight="0" />
+<hidden value="false" />
+<cdrectangleparam minX="10" maxX="2500" minY="10" maxY="1500" />
+<infoparam name="start state" value="null" />
+<new d="false" />
+<TGConnectingPoint num="0" id="451" />
+<tags value="" />
+</COMPONENT>
+
+
+</AVATARStateMachineDiagramPanel>
+
+</Modeling>
+
+
+
+
+</TURTLEGMODELING>

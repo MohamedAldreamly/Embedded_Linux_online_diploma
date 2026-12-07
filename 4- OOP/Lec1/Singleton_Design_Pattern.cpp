@@ -51,7 +51,6 @@ public:
     {
         // Created only once on the first call
         static CounterStack instance;
-
         return instance; // Return reference, not copy
     }
 };
