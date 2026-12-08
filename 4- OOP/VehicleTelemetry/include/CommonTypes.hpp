@@ -4,36 +4,32 @@
  * File         : CommonTypes.hpp
  * Author       : Mohamed Aldreamly
  * Created      : 2026-12-07
- * Version      : 1.0.0
+ * Version      : 1.2.0
  * Language     : C++17
  *
  * Description:
- *     Defines the common data types, enumerations, and data structures
- *     shared across all system components.
+ *     Defines the shared data types used throughout the vehicle
+ *     telemetry and diagnostic system.
  *
  * Responsibilities:
- *     - Define sensor identification types.
- *     - Define signal types and reading statuses.
- *     - Define telemetry data containers.
- *     - Define diagnostic results and severity levels.
- *     - Define control commands and protection states.
- *
- * Dependencies:
- *     - <cstdint>
- *     - <array>
- *     - <optional>
+ *     - Define sensor identifiers and signal types.
+ *     - Define raw and processed telemetry structures.
+ *     - Define diagnostic results and reports.
+ *     - Define corrective control commands and states.
+ *     - Define simulation scenarios and execution states.
+ *     - Define logging events and subsystem status.
  *
  * Design Reference:
- *     Software Architecture and Design Description (SADD V1.0)
+ *     SADD V1.0 with revised ACC protection policy V1.2.
  *
  ******************************************************************************/
 
 /**
  * @file CommonTypes.hpp
- * @brief Common data types and system-wide data contracts.
+ * @brief Centralized shared system data types.
  * @author Mohamed Aldreamly
  * @date 2026-12-07
- * @version 1.0.0
+ * @version 1.2.0
  */
 
 #ifndef COMMON_TYPES_HPP
@@ -44,197 +40,253 @@
  *===========================================================================*/
 
 #include <cstdint>
+#include <cstddef>
 #include <array>
 #include <optional>
+#include <chrono>
+#include <string>
 
 /*============================================================================
- * Type Aliases
+ * Sensor Identification
  *===========================================================================*/
 
 /**
- * @brief Fixed-width type used to identify individual sensors.
- *
- * @note Sensor ID 0 is reserved for an unassigned sensor identity.
+ * @brief Unique identifier assigned to a physical sensor.
  */
 using SensorID = std::uint16_t;
 
 /*============================================================================
- * Enumerations
+ * Enumeration Definitions
  *===========================================================================*/
 
 /**
- * @brief Identifies the physical signal represented by a reading.
- *
- * @details
- * The system contains five sensors producing six independent signals.
- * The battery sensor provides both charge and temperature measurements.
+ * @brief Supported vehicle telemetry signals.
  */
 enum class SignalType : std::uint8_t
 {
-    Speed,              ///< Vehicle speed in km/h.
-    RadarDistance,      ///< Obstacle distance in meters.
-    EngineTemperature,  ///< Engine temperature in degrees Celsius.
-    BatteryCharge,      ///< Battery charge percentage.
-    BatteryTemperature, ///< Battery temperature in degrees Celsius.
-    FuelLevel           ///< Remaining fuel percentage.
+    Speed,
+    RadarDistance,
+    EngineTemperature,
+    BatteryCharge,
+    BatteryTemperature,
+    FuelLevel
 };
 
 /**
- * @brief Represents the validation status of a sensor reading.
+ * @brief Validation status of a sensor reading.
  */
 enum class ReadingStatus : std::uint8_t
 {
-    Valid,      ///< Available and within the permitted range.
-    Invalid,    ///< Available but numerically invalid or out of range.
-    Unavailable ///< No reading was supplied.
+    Valid,
+    Invalid,
+    Unavailable
 };
 
 /**
- * @brief Defines the diagnostic severity of a valid sensor reading.
- *
- * @note Invalid and unavailable readings do not have a severity.
+ * @brief Diagnostic severity of a valid telemetry reading.
  */
 enum class Severity : std::uint8_t
 {
-    Normal,  ///< Reading is within normal operating limits.
-    Warning, ///< Reading requires attention.
-    Error,   ///< Reading indicates an abnormal condition.
-    Critical ///< Reading indicates a critical condition.
+    Normal,
+    Warning,
+    Error,
+    Critical
 };
 
 /**
- * @brief Defines the corrective actions supported by the ACC.
- *
- * @note Enumeration values do not directly represent action priorities.
+ * @brief Supported corrective control actions.
  */
 enum class ControlAction : std::uint8_t
 {
-    NoAction,       ///< No corrective command is currently required.
-    ReduceSpeed,    ///< Reduce speed toward the configured target.
-    LimitSpeed,     ///< Restrict speed to the configured limit.
-    ControlledStop, ///< Request a controlled reduction to zero speed.
-    EmergencyBrake  ///< Request the highest-priority stopping action.
+    NoAction,
+    ReduceSpeed,
+    LimitSpeed,
+    ControlledStop,
+    EmergencyBrake
 };
 
 /**
- * @brief Represents the current state of the ACC protection mechanism.
+ * @brief Current ACC protection state.
+ *
+ * @note Emergency braking is the only latched protection.
  */
 enum class ControlState : std::uint8_t
 {
-    Normal,           ///< No active protection.
-    ProtectionActive, ///< A protection requirement is active.
-    Recovery,         ///< Clear conditions are being verified.
-    LatchedProtection ///< Protection requires an explicit safe reset.
+    Normal,
+    ProtectionActive,
+    LatchedProtection
+};
+
+/**
+ * @brief Supported deterministic simulation scenarios.
+ */
+enum class ScenarioType : std::uint8_t
+{
+    SpeedReduction,
+    SpeedLimitation,
+    ControlledStop,
+    EmergencyBraking,
+    MultipleFaults
+};
+
+/**
+ * @brief Current simulation engine execution status.
+ */
+enum class ScenarioStatus : std::uint8_t
+{
+    Ready,
+    Running,
+    Completed
+};
+
+/**
+ * @brief Overall vehicle system execution status.
+ */
+enum class SystemStatus : std::uint8_t
+{
+    Ready,
+    Running,
+    Completed,
+    Stopped,
+    Failed
+};
+
+/**
+ * @brief Importance level of a logging event.
+ */
+enum class LogLevel : std::uint8_t
+{
+    Info,
+    Warning,
+    Error,
+    Critical
+};
+
+/**
+ * @brief Logical source of a logging event.
+ */
+enum class LogSource : std::uint8_t
+{
+    Vehicle,
+    Simulation,
+    Sensors,
+    Diagnostics,
+    ACC,
+    Logger
 };
 
 /*============================================================================
- * Telemetry Data Structures
+ * Sensor Reading Structures
  *===========================================================================*/
 
 /**
- * @brief Represents a raw, unvalidated sensor reading.
- *
- * @details
- * Generated by the simulation engine before sensor validation.
- * Availability is represented independently of the numerical value.
+ * @struct RawReading
+ * @brief Represents an unprocessed sensor measurement.
  */
 struct RawReading
 {
-    double value{0.0};     ///< Raw measurement in engineering units.
-    bool available{false}; ///< Indicates whether a reading is available.
+    /// Raw measurement value.
+    double value{0.0};
+
+    /// Indicates whether the measurement is available.
+    bool available{false};
 };
 
 /**
- * @brief Represents a processed sensor reading.
+ * @struct SensorReading
+ * @brief Represents a validated sensor measurement.
  *
- * @details
- * Contains the measurement and its validation status after processing
- * by the corresponding sensor component.
- *
- * @warning The value must only be used as a valid measurement when
- *          status is ReadingStatus::Valid.
+ * @note The status field must be checked before using the value.
  */
 struct SensorReading
 {
-    double value{0.0}; ///< Processed measurement.
+    /// Processed measurement value.
+    double value{0.0};
 
-    ReadingStatus status{
-        ReadingStatus::Unavailable}; ///< Validation result.
-};
-
-/**
- * @brief Container for all raw telemetry signals in one system cycle.
- *
- * @details
- * Written by the SimulationEngine and consumed by the sensor components.
- */
-struct RawTelemetryData
-{
-    RawReading speed{};              ///< Raw vehicle speed.
-    RawReading radarDistance{};      ///< Raw obstacle distance.
-    RawReading engineTemperature{};  ///< Raw engine temperature.
-    RawReading batteryCharge{};      ///< Raw battery charge.
-    RawReading batteryTemperature{}; ///< Raw battery temperature.
-    RawReading fuelLevel{};          ///< Raw fuel level.
-};
-
-/**
- * @brief Container for all processed telemetry signals.
- *
- * @details
- * Updated by the sensor components after validating their corresponding
- * raw readings.
- */
-struct ProcessedTelemetryData
-{
-    SensorReading speed{};              ///< Validated vehicle speed.
-    SensorReading radarDistance{};      ///< Validated obstacle distance.
-    SensorReading engineTemperature{};  ///< Validated engine temperature.
-    SensorReading batteryCharge{};      ///< Validated battery charge.
-    SensorReading batteryTemperature{}; ///< Validated battery temperature.
-    SensorReading fuelLevel{};          ///< Validated fuel level.
+    /// Measurement validation status.
+    ReadingStatus status{ReadingStatus::Unavailable};
 };
 
 /*============================================================================
- * Diagnostic Data Structures
+ * Centralized Telemetry Structures
  *===========================================================================*/
 
 /**
- * @brief Represents the diagnostic result of one telemetry signal.
- *
- * @details
- * Associates a sensor identity and signal type with its validation
- * status and optional diagnostic severity.
- *
- * @note Severity is absent for invalid or unavailable readings.
+ * @struct RawTelemetryData
+ * @brief Contains all unprocessed vehicle telemetry signals.
  */
-struct DiagnosticResult
+struct RawTelemetryData
 {
-    SensorID sensorID{0}; ///< Associated sensor identity.
+    RawReading speed{};
 
-    SignalType signalType{
-        SignalType::Speed}; ///< Type of signal being diagnosed.
+    RawReading radarDistance{};
 
-    ReadingStatus status{
-        ReadingStatus::Unavailable}; ///< Reading validation status.
+    RawReading engineTemperature{};
 
-    std::optional<Severity> severity{}; ///< Optional diagnostic severity.
+    RawReading batteryCharge{};
+
+    RawReading batteryTemperature{};
+
+    RawReading fuelLevel{};
 };
 
 /**
+ * @struct ProcessedTelemetryData
+ * @brief Contains all validated vehicle telemetry signals.
+ */
+struct ProcessedTelemetryData
+{
+    SensorReading speed{};
+
+    SensorReading radarDistance{};
+
+    SensorReading engineTemperature{};
+
+    SensorReading batteryCharge{};
+
+    SensorReading batteryTemperature{};
+
+    SensorReading fuelLevel{};
+};
+
+/*============================================================================
+ * Diagnostic Structures
+ *===========================================================================*/
+
+/**
+ * @struct DiagnosticResult
+ * @brief Represents the diagnostic evaluation of one signal.
+ *
+ * @note Severity is unavailable when the reading is invalid
+ *       or unavailable.
+ */
+struct DiagnosticResult
+{
+    /// Identifier of the associated sensor.
+    SensorID sensorID{0};
+
+    /// Type of the evaluated telemetry signal.
+    SignalType signalType{SignalType::Speed};
+
+    /// Validation status of the evaluated reading.
+    ReadingStatus status{ReadingStatus::Unavailable};
+
+    /// Optional diagnostic severity.
+    std::optional<Severity> severity{};
+};
+
+/**
+ * @struct DiagnosticReport
  * @brief Contains diagnostic results for all six telemetry signals.
  *
  * @details
- * Results are stored in a fixed order:
- *
- *     Index 0: Vehicle speed
- *     Index 1: Radar distance
- *     Index 2: Engine temperature
- *     Index 3: Battery charge
- *     Index 4: Battery temperature
- *     Index 5: Fuel level
- *
- * @note The Diagnostics component updates all results during each cycle.
+ * Result ordering:
+ *     0 - Speed
+ *     1 - Radar distance
+ *     2 - Engine temperature
+ *     3 - Battery charge
+ *     4 - Battery temperature
+ *     5 - Fuel level
  */
 struct DiagnosticReport
 {
@@ -242,31 +294,68 @@ struct DiagnosticReport
 };
 
 /*============================================================================
- * Control Data Structures
+ * Corrective Control Structures
  *===========================================================================*/
 
 /**
- * @brief Represents a corrective control command.
+ * @struct ControlCommand
+ * @brief Represents a corrective control requirement.
  *
- * @details
- * Contains the requested action, its optional target speed,
- * and the signal responsible for the action.
- *
- * @note NoAction does not require a target speed or a triggering signal.
- * @note An inactive corrective command does not necessarily mean that
- *       the ACC protection state has been cleared.
- *
- * @warning Commands represent simulated control decisions and are not
- *          intended to operate physical vehicle actuators.
+ * @note NoAction does not require a target speed or reason.
  */
 struct ControlCommand
 {
-    ControlAction action{
-        ControlAction::NoAction}; ///< Requested corrective action.
+    /// Requested corrective control action.
+    ControlAction action{ControlAction::NoAction};
 
-    std::optional<double> targetSpeed{}; ///< Target speed in km/h.
+    /// Optional corrective speed target in km/h.
+    std::optional<double> targetSpeed{};
 
-    std::optional<SignalType> reason{}; ///< Triggering telemetry signal.
+    /// Optional signal responsible for the corrective action.
+    std::optional<SignalType> reason{};
+};
+
+/*============================================================================
+ * Logging Structures
+ *===========================================================================*/
+
+/**
+ * @struct LogEvent
+ * @brief Represents a complete system logging event.
+ */
+struct LogEvent
+{
+    /// Time at which the event was generated.
+    std::chrono::system_clock::time_point timestamp{
+        std::chrono::system_clock::now()};
+
+    /// Global execution cycle associated with the event.
+    std::uint64_t cycleID{0};
+
+    /// Importance level of the event.
+    LogLevel level{LogLevel::Info};
+
+    /// Logical source of the event.
+    LogSource source{LogSource::Vehicle};
+
+    /// Human-readable event description.
+    std::string message{};
+};
+
+/**
+ * @struct LoggerStatus
+ * @brief Snapshot of the logging subsystem status.
+ */
+struct LoggerStatus
+{
+    /// Indicates whether the logging file is currently usable.
+    bool healthy{false};
+
+    /// Number of events waiting to be written.
+    std::size_t pendingEvents{0};
+
+    /// Total number of rejected or overwritten events.
+    std::uint64_t droppedEvents{0};
 };
 
 /*============================================================================

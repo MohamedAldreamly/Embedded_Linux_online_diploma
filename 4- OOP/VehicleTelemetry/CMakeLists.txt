@@ -26,6 +26,11 @@ add_library(vehicle_core STATIC
     src/Vehicle.cpp
 )
 target_include_directories(vehicle_core PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")
+
+# Portable threading support for periodic scheduling.
+find_package(Threads REQUIRED)
+target_link_libraries(vehicle_core PUBLIC Threads::Threads)
+
 add_executable(vehicle_telemetry src/main.cpp)
 target_link_libraries(vehicle_telemetry PRIVATE vehicle_core)
 include(CTest)
